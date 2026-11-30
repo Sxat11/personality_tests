@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de Personalidad - Aquí No Hay Quien Viva</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            background-color: #14100c;
+            background-image: linear-gradient(rgba(15, 12, 10, 0.72), rgba(15, 12, 10, 0.85)), url('anhqv_fondo.jpg');
+            background-size: cover;
+            background-position: top center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 85px 25px 40px 25px;
+            color: #fff;
+        }
+
+        /* Placa en la esquina superior izquierda */
+        .placa-direccion {
+            position: fixed;
+            top: 20px;
+            left: 25px;
+            background-color: #1b365d;
+            color: #ffffff;
+            border: 2px solid #ffffff;
+            padding: 7px 16px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            border-radius: 4px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+            z-index: 20;
+            text-decoration: none;
+        }
+
+        /* Logotipo en la esquina superior derecha */
+        .logo-esquina {
+            position: fixed;
+            top: 15px;
+            right: 25px;
+            z-index: 20;
+        }
+
+        .logo-esquina img {
+            width: 170px;
+            height: auto;
+            filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.9));
+        }
+
+        /* Tarjeta principal MÁS ANCHA (920px) */
+        .test-card {
+            background: rgba(24, 19, 16, 0.84);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 2px solid rgba(212, 175, 55, 0.85);
+            border-radius: 20px;
+            padding: 35px 45px;
+            max-width: 920px;
+            width: 100%;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85);
+            animation: aparecerSuave 0.5s ease-out forwards;
+        }
+
+        @keyframes aparecerSuave {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Cabecera y barra de progreso */
+        .progreso-contenedor {
+            margin-bottom: 22px;
+        }
+
+        .progreso-texto {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #d4af37;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .barra-fondo {
+            width: 100%;
+            height: 8px;
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .barra-relleno {
+            width: 10%;
+            height: 100%;
+            background: linear-gradient(90deg, #d32f2f, #f8b500);
+            border-radius: 10px;
+            transition: width 0.4s ease;
+        }
+
+        /* Pregunta */
+        .pregunta-titulo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            line-height: 1.35;
+            color: #f8b500;
+            margin-bottom: 25px;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+        }
+
+        /* Cuadrícula 2x2 para aprovechar el mayor ancho */
+        .opciones-lista {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .opcion-btn {
+            background: rgba(255, 255, 255, 0.07);
+            border: 1.5px solid rgba(255, 255, 255, 0.2);
+            border-radius: 14px;
+            padding: 16px 18px;
+            color: #f5f5f5;
+            font-size: 0.95rem;
+            line-height: 1.4;
+            font-weight: 500;
+            text-align: left;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            transition: all 0.25s ease;
+        }
+
+        .opcion-btn:hover {
+            background: rgba(248, 181, 0, 0.15);
+            border-color: #f8b500;
+            transform: translateY(-2px);
+        }
+
+        .opcion-btn.seleccionada {
+            background: linear-gradient(135deg, rgba(211, 47, 47, 0.8), rgba(154, 0, 7, 0.9));
+            border-color: #f8b500;
+            color: #fff;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(211, 47, 47, 0.4);
+        }
+
+        .letra-opcion {
+            background: rgba(0, 0, 0, 0.45);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #f8b500;
+            font-weight: 800;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 0.88rem;
+        }
+
+        .opcion-btn.seleccionada .letra-opcion {
+            background: #f8b500;
+            color: #14100c;
+            border-color: #f8b500;
+        }
+
+        /* Imagen inferior */
+        .imagen-pregunta {
+            width: 100%;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 2px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+            margin-bottom: 22px;
+        }
+
+        .imagen-pregunta img {
+            width: 100%;
+            max-height: 260px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Botón Siguiente */
+        .pie-tarjeta {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .btn-siguiente {
+            background: linear-gradient(135deg, #d32f2f, #9a0007);
+            color: white;
+            border: none;
+            padding: 14px 32px;
+            font-size: 0.98rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 50px;
+            cursor: pointer;
+            opacity: 0.4;
+            pointer-events: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-siguiente.activo {
+            opacity: 1;
+            pointer-events: auto;
+            box-shadow: 0 6px 20px rgba(211, 47, 47, 0.5);
+        }
+
+        .btn-siguiente.activo:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(211, 47, 47, 0.8);
+        }
+
+        /* --- ESTILOS DE LA PANTALLA DE RESULTADO --- */
+        .resultado-contenedor {
+            display: none;
+            text-align: center;
+            animation: aparecerSuave 0.7s ease-out forwards;
+        }
+
+        .resultado-etiqueta {
+            display: inline-block;
+            background: rgba(248, 181, 0, 0.15);
+            border: 1px solid #f8b500;
+            color: #f8b500;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .resultado-nombre {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: #f8b500;
+            text-shadow: 2px 2px 0px #8b1e1e;
+            margin-bottom: 8px;
+        }
+
+        .resultado-frase {
+            font-style: italic;
+            font-size: 1.15rem;
+            color: #d4af37;
+            margin-bottom: 20px;
+        }
+
+        .resultado-imagen {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #d4af37;
+            margin: 0 auto 20px auto;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+            display: block;
+        }
+
+        .resultado-descripcion {
+            font-size: 1.05rem;
+            line-height: 1.65;
+            color: #e8e8e8;
+            max-width: 720px;
+            margin: 0 auto 25px auto;
+        }
+
+        .ejes-resumen {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .eje-badge {
+            background: rgba(0, 0, 0, 0.45);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 10px 18px;
+            border-radius: 12px;
+            font-size: 0.85rem;
+        }
+
+        .eje-badge strong {
+            color: #f8b500;
+            display: block;
+            font-size: 1rem;
+            margin-top: 3px;
+        }
+
+        .btn-reiniciar {
+            background: linear-gradient(135deg, #d32f2f, #9a0007);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            padding: 15px 34px;
+            font-size: 1rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-reiniciar:hover {
+            transform: scale(1.04);
+            box-shadow: 0 8px 25px rgba(211, 47, 47, 0.7);
+        }
+
+        /* Adaptación a pantallas pequeñas */
+        @media (max-width: 768px) {
+            body { padding-top: 75px; }
+            .placa-direccion { top: 12px; left: 12px; font-size: 0.7rem; padding: 5px 10px; }
+            .logo-esquina { top: 10px; right: 12px; }
+            .logo-esquina img { width: 120px; }
+            .test-card { padding: 25px 20px; }
+            .opciones-lista { grid-template-columns: 1fr; }
+            .pregunta-titulo { font-size: 1.25rem; }
+            .resultado-nombre { font-size: 1.9rem; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="index.html" class="placa-direccion" title="Volver a la portada">Calle Desengaño, 21</a>
+
+    <div class="logo-esquina">
+        <img src="anhqv_titulo.png" alt="Aquí No Hay Quien Viva">
+    </div>
+
+    <main class="test-card">
+        
+        <!-- BLOQUE DE PREGUNTAS -->
+        <div id="bloque-preguntas">
+            <div class="progreso-contenedor">
+                <div class="progreso-texto">
+                    <span id="texto-contador">Pregunta 1 de 10</span>
+                    <span id="texto-tema">Junta Urgente</span>
+                </div>
+                <div class="barra-fondo">
+                    <div id="barra-relleno" class="barra-relleno"></div>
+                </div>
+            </div>
+
+            <h2 id="pregunta-titulo" class="pregunta-titulo"></h2>
+
+            <div id="opciones-lista" class="opciones-lista"></div>
+
+            <div id="contenedor-imagen" class="imagen-pregunta">
+                <img id="imagen-pregunta" src="" alt="Escena de la pregunta" onerror="document.getElementById('contenedor-imagen').style.display='none'">
+            </div>
+
+            <div class="pie-tarjeta">
+                <button id="btn-siguiente" class="btn-siguiente" onclick="avanzarPregunta()">
+                    Siguiente ➔
+                </button>
+            </div>
+        </div>
+
+        <!-- BLOQUE DE RESULTADO FINAL -->
+        <div id="bloque-resultado" class="resultado-contenedor">
+            <div id="resultado-afinidad" class="resultado-etiqueta">Afinidad: 94%</div>
+            <h2 id="resultado-nombre" class="resultado-nombre">Juan Cuesta</h2>
+            <p id="resultado-frase" class="resultado-frase">"¡Qué follón!"</p>
+            
+            <img id="resultado-imagen" class="resultado-imagen" src="" alt="Tu vecino" onerror="this.style.display='none'">
+            
+            <p id="resultado-descripcion" class="resultado-descripcion"></p>
+
+            <div id="ejes-resumen" class="ejes-resumen"></div>
+
+            <button class="btn-reiniciar" onclick="reiniciarTest()">Volver a hacer el test</button>
+        </div>
+
+    </main>
+
+    <script>
+        // BASE DE DATOS DE LAS 10 PREGUNTAS
+        // Cada opción modifica los 3 ejes: [Orden (X), Conflicto (Y), Motivación/Idealismo (Z)]
+        const preguntas = [
+            {
+                tema: "Junta Urgente",
+                texto: "Son las 11 de la noche y convocan una junta urgente en el rellano porque alguien ha dejado bolsas de basura en el portal. ¿Qué haces?",
+                imagen: "pregunta1.jpg",
+                opciones: [
+                    { texto: "Bajo con el libro de actas en la mano dispuesto a leer los estatutos y poner orden.", ejes: [2, -1, 2] },
+                    { texto: "Salgo alterado señalando culpables porque esto es un ataque directo a la convivencia.", ejes: [1, 2, 1] },
+                    { texto: "Pongo cara de indignación para disimular, aunque sé perfectamente que la bolsa es mía.", ejes: [-1, 2, -1] },
+                    { texto: "Me hago el dormido en la portería o aprovecho para cobrar un extra por bajarla.", ejes: [-2, -1, -2] }
+                ]
+            },
+            {
+                tema: "Derrama inesperada",
+                texto: "Se rompe la caldera del edificio en pleno enero y hay que pagar una derrama de 400€ por vecino. ¿Cuál es tu reacción?",
+                imagen: "pregunta2.jpg",
+                opciones: [
+                    { texto: "Organizo presupuestos comparativos y exijo que todo se vote legalmente por mayoría.", ejes: [2, 0, 2] },
+                    { texto: "Entro en pánico pensando que voy a morir congelado y discuto con el presidente.", ejes: [1, 2, 1] },
+                    { texto: "Digo que este mes me viene fatal y empiezo a dar largas para retrasar el pago.", ejes: [-2, 1, -2] },
+                    { texto: "Propongo arreglarla yo mismo con cinta aislante y cobrar la mitad en negro.", ejes: [-2, -1, -2] }
+                ]
+            },
+            {
+                tema: "Ruidos nocturnos",
+                texto: "El vecino de arriba monta una fiesta un martes a las 3 de la madrugada con música a todo volumen.",
+                imagen: "pregunta3.jpg",
+                opciones: [
+                    { texto: "Subo educadamente a recordarle la ordenanza municipal sobre ruidos.", ejes: [2, -1, 2] },
+                    { texto: "Golpeo el techo con el palo de la escoba mientras grito que voy a llamar a la policía.", ejes: [1, 2, 1] },
+                    { texto: "Me pongo tapones y paso del tema; bastante tengo yo con mi vida.", ejes: [-1, -2, -1] },
+                    { texto: "Subo a ver si sobra algo de picoteo y me uno a la fiesta.", ejes: [-2, -1, -2] }
+                ]
+            },
+            {
+                tema: "Cotilleos en el patio",
+                texto: "Escuchas desde la ventana del patio interior una discusión monumental entre dos vecinos.",
+                imagen: "pregunta4.jpg",
+                opciones: [
+                    { texto: "Cierro la ventana por respeto a la intimidad, aunque me muera de curiosidad.", ejes: [1, -2, 2] },
+                    { texto: "Me asomo disimuladamente y luego lo comento indignado en el rellano.", ejes: [1, 1, 0] },
+                    { texto: "Abro la ventana de par en par con una taza de café para no perderme detalle.", ejes: [-1, 1, -1] },
+                    { texto: "Uso esa información más tarde en mi propio beneficio si me hace falta un favor.", ejes: [-2, -1, -2] }
+                ]
+            },
+            {
+                tema: "Organización personal",
+                texto: "Si alguien entrara ahora mismo por sorpresa en tu casa, ¿qué se encontraría?",
+                imagen: "pregunta5.jpg",
+                opciones: [
+                    { texto: "Todo impecable, ordenado por categorías y con los recibos archivados.", ejes: [2, 0, 1] },
+                    { texto: "Bastante ordenado, aunque con alguna zona caótica fruto de mis nervios.", ejes: [1, 1, 1] },
+                    { texto: "Ropa encima de la silla, platos sin fregar y facturas sin abrir en la mesa.", ejes: [-2, 1, -1] },
+                    { texto: "Lo mínimo indispensable para sobrevivir; paso más tiempo fuera que dentro.", ejes: [-2, -1, -2] }
+                ]
+            },
+            {
+                tema: "Vida laboral",
+                texto: "Tu jefe te pide quedarte dos horas extra sin cobrar porque hay un marrón urgente en la empresa.",
+                imagen: "pregunta6.jpg",
+                opciones: [
+                    { texto: "Acepto por sentido del deber y compromiso con la institución.", ejes: [2, -1, 2] },
+                    { texto: "Me quejo en voz alta de lo injusto que es, me estreso, pero acabo haciéndolo.", ejes: [1, 2, 1] },
+                    { texto: "Le monto un pollo monumental diciendo que me tiene explotado.", ejes: [-1, 2, -1] },
+                    { texto: "Me invento una urgencia médica de un familiar y desaparezco en 30 segundos.", ejes: [-2, -2, -2] }
+                ]
+            },
+            {
+                tema: "Un paquete sospechoso",
+                texto: "El repartidor te deja por error un paquete dirigido a un vecino con el que te llevas fatal.",
+                imagen: "pregunta7.jpg",
+                opciones: [
+                    { texto: "Se lo llevo intacto inmediatamente para demostrar mi integridad moral.", ejes: [2, -1, 2] },
+                    { texto: "Se lo entrego con cara de pocos amigos y recalcando que le estoy haciendo un favor.", ejes: [1, 1, 1] },
+                    { texto: "Lo dejo en el felpudo sin llamar para no tener que verle la cara.", ejes: [-1, -1, -1] },
+                    { texto: "Lo miro al trasluz a ver qué es antes de decidir si se lo doy o digo que no llegó.", ejes: [-2, -1, -2] }
+                ]
+            },
+            {
+                tema: "Cenando con amigos",
+                texto: "Llega la cuenta de una cena de grupo y alguien propone dividir a partes iguales aunque tú solo pediste ensalada.",
+                imagen: "pregunta8.jpg",
+                opciones: [
+                    { texto: "Pago mi parte proporcional exacta con calculadora para que todo sea justo.", ejes: [2, 0, 1] },
+                    { texto: "Me indigno muchísimo por dentro, pero pago para no quedar mal y luego me desahogo.", ejes: [0, 1, 2] },
+                    { texto: "Suelto un comentario cortante dejando claro que yo no pienso pagar el chuletón de nadie.", ejes: [-1, 2, -1] },
+                    { texto: "Voy al baño justo cuando sacan el datáfono y vuelvo cuando ya han pagado.", ejes: [-2, -2, -2] }
+                ]
+            },
+            {
+                tema: "Gestión de crisis",
+                texto: "Te das cuenta de que has cometido un error grave que afecta a otras personas. ¿Cómo lo gestionas?",
+                imagen: "pregunta9.jpg",
+                opciones: [
+                    { texto: "Asumo mi responsabilidad públicamente y presento un plan para solucionarlo.", ejes: [2, -1, 2] },
+                    { texto: "Entro en bucle nervioso buscando explicaciones y culpando a las circunstancias.", ejes: [1, 2, 1] },
+                    { texto: "Me pongo a la defensiva si alguien me lo recrimina: '¡Tampoco es para tanto!'", ejes: [-1, 2, -1] },
+                    { texto: "Borro cualquier prueba y echo balones fuera como si no supiera nada.", ejes: [-2, -1, -2] }
+                ]
+            },
+            {
+                tema: "Tu lema vital",
+                texto: "Si tuvieras que elegir una filosofía de vida para sobrevivir en esta comunidad, ¿cuál sería?",
+                imagen: "pregunta10.jpg",
+                opciones: [
+                    { texto: "Sin normas ni respeto mutuo, volveríamos a la selva.", ejes: [2, -1, 2] },
+                    { texto: "La vida ya es bastante estresante como para que encima me toquen las narices.", ejes: [1, 2, 1] },
+                    { texto: "Voy improvisando sobre la marcha; bastante hago con llegar a fin de mes.", ejes: [-2, 1, -1] },
+                    { texto: "El que no corre, vuela: hay que buscarse la vida como sea.", ejes: [-2, -1, -2] }
+                ]
+            }
+        ];
+
+        // PERFILES DE LOS PERSONAJES CON SUS COORDENADAS [X: Orden, Y: Conflicto, Z: Motivación]
+        const personajes = [
+            {
+                id: "juan",
+                nombre: "Juan Cuesta",
+                frase: "«¡Qué follón! ¡Un poco de por favor!»",
+                imagen: "resultado_juan.jpg",
+                coords: [16, -4, 16],
+                descripcion: "Eres el pilar institucional de cualquier grupo. Te tomas las responsabilidades muy en serio, te preocupa guardar las formas y siempre intentas mediar aplicando el sentido común y las normas... aunque la realidad acabe superándote."
+            },
+            {
+                id: "mauri",
+                nombre: "Mauri Hidalgo",
+                frase: "«¡No puedo más, me va a dar algo!»",
+                imagen: "resultado_mauri.jpg",
+                coords: [10, 16, 10],
+                descripcion: "Tienes buen corazón y te gusta tener tu vida bajo control, pero tu nivel de tolerancia al caos es mínimo. Cuando algo se sale de tus planes entras en bucle neurótico y necesitas desahogarte al instante."
+            },
+            {
+                id: "belen",
+                nombre: "Belén López",
+                frase: "«¡Vete a la mierda!»",
+                imagen: "resultado_belen.jpg",
+                coords: [-12, 14, -8],
+                descripcion: "Sobrevives a base de improvisación, carácter y mucho sarcasmo. No soportas que te den lecciones de moral, saltas a la mínima cuando te sientes atacado y vas apagando fuegos según van surgiendo en tu día a día."
+            },
+            {
+                id: "emilio",
+                nombre: "Emilio Delgado",
+                frase: "«Un poquito de por favor...»",
+                imagen: "resultado_emilio.jpg",
+                coords: [-16, -10, -16],
+                descripcion: "Eres el rey de la picaresca y el pragmatismo puro. Evitas los dramas innecesarios escaqueándote con elegancia, improvisas soluciones sobre la marcha y siempre encuentras la forma de sacar algún beneficio de cada situación."
+            }
+        ];
+
+        let indiceActual = 0;
+        let opcionSeleccionadaActual = null;
+        // Acumulador de ejes del usuario: [X, Y, Z]
+        let puntuacionUsuario = [0, 0, 0];
+
+        function cargarPregunta() {
+            const p = preguntas[indiceActual];
+            opcionSeleccionadaActual = null;
+
+            // Actualizar cabecera y barra de progreso
+            document.getElementById("texto-contador").textContent = `Pregunta ${indiceActual + 1} de ${preguntas.length}`;
+            document.getElementById("texto-tema").textContent = p.tema;
+            const porcentaje = ((indiceActual + 1) / preguntas.length) * 100;
+            document.getElementById("barra-relleno").style.width = `${porcentaje}%`;
+
+            // Texto de la pregunta
+            document.getElementById("pregunta-titulo").textContent = p.texto;
+
+            // Cargar opciones
+            const contenedorOpciones = document.getElementById("opciones-lista");
+            contenedorOpciones.innerHTML = "";
+            const letras = ["A", "B", "C", "D"];
+
+            p.opciones.forEach((op, index) => {
+                const btn = document.createElement("button");
+                btn.className = "opcion-btn";
+                btn.innerHTML = `
+                    <span class="letra-opcion">${letras[index]}</span>
+                    <span>${op.texto}</span>
+                `;
+                btn.onclick = () => seleccionarOpcion(btn, op.ejes);
+                contenedorOpciones.appendChild(btn);
+            });
+
+            // Cargar imagen (si existe en la carpeta, se muestra; si no, onerror la oculta limpiamente)
+            const contImg = document.getElementById("contenedor-imagen");
+            const imgEl = document.getElementById("imagen-pregunta");
+            contImg.style.display = "block";
+            imgEl.src = p.imagen;
+
+            // Desactivar botón siguiente hasta que elija
+            const btnSig = document.getElementById("btn-siguiente");
+            btnSig.classList.remove("activo");
+            btnSig.textContent = (indiceActual === preguntas.length - 1) ? "Ver mi resultado ✨" : "Siguiente ➔";
+        }
+
+        function seleccionarOpcion(boton, ejesOpcion) {
+            const botones = document.querySelectorAll(".opcion-btn");
+            botones.forEach(b => b.classList.remove("seleccionada"));
+            boton.classList.add("seleccionada");
+
+            opcionSeleccionadaActual = ejesOpcion;
+            document.getElementById("btn-siguiente").classList.add("activo");
+        }
+
+        function avanzarPregunta() {
+            if (!opcionSeleccionadaActual) return;
+
+            // Sumar los ejes de la opción elegida
+            puntuacionUsuario[0] += opcionSeleccionadaActual[0];
+            puntuacionUsuario[1] += opcionSeleccionadaActual[1];
+            puntuacionUsuario[2] += opcionSeleccionadaActual[2];
+
+            indiceActual++;
+
+            if (indiceActual < preguntas.length) {
+                cargarPregunta();
+            } else {
+                mostrarResultado();
+            }
+        }
+
+        function mostrarResultado() {
+            document.getElementById("bloque-preguntas").style.display = "none";
+            document.getElementById("bloque-resultado").style.display = "block";
+
+            // Calcular distancia euclidiana en 3D entre el usuario y cada personaje
+            let mejorPersonaje = null;
+            let menorDistancia = Infinity;
+
+            personajes.forEach(personaje => {
+                const dx = puntuacionUsuario[0] - personaje.coords[0];
+                const dy = puntuacionUsuario[1] - personaje.coords[1];
+                const dz = puntuacionUsuario[2] - personaje.coords[2];
+                const distancia = Math.sqrt(dx * dx + dy * dy + dz * dz);
+
+                if (distancia < menorDistancia) {
+                    menorDistancia = distancia;
+                    mejorPersonaje = personaje;
+                }
+            });
+
+            // Convertir distancia en porcentaje de afinidad (distancia máxima aprox ~55)
+            let afinidad = Math.round(Math.max(55, Math.min(99, 100 - (menorDistancia * 1.4))));
+
+            // Rellenar datos en pantalla
+            document.getElementById("resultado-afinidad").textContent = `Compatibilidad: ${afinidad}%`;
+            document.getElementById("resultado-nombre").textContent = mejorPersonaje.nombre;
+            document.getElementById("resultado-frase").textContent = mejorPersonaje.frase;
+            document.getElementById("resultado-descripcion").textContent = mejorPersonaje.descripcion;
+            document.getElementById("resultado-imagen").src = mejorPersonaje.imagen;
+
+            // Mostrar lectura de los 3 ejes psicológicos
+            const ordenTxt = puntuacionUsuario[0] >= 0 ? "Metódico" : "Improvisador";
+            const conflictoTxt = puntuacionUsuario[1] >= 0 ? "Intenso / Reactivo" : "Evasivo / Tranquilo";
+            const motivacionTxt = puntuacionUsuario[2] >= 0 ? "Idealista / Normativo" : "Pragmático / Pícaro";
+
+            document.getElementById("ejes-resumen").innerHTML = `
+                <div class="eje-badge">Estilo vital<strong>${ordenTxt}</strong></div>
+                <div class="eje-badge">Ante los problemas<strong>${conflictoTxt}</strong></div>
+                <div class="eje-badge">Motivación<strong>${motivacionTxt}</strong></div>
+            `;
+        }
+
+        function reiniciarTest() {
+            indiceActual = 0;
+            puntuacionUsuario = [0, 0, 0];
+            document.getElementById("bloque-resultado").style.display = "none";
+            document.getElementById("bloque-preguntas").style.display = "block";
+            cargarPregunta();
+        }
+
+        // Iniciar la primera pregunta al cargar
+        cargarPregunta();
+    </script>
+
+</body>
+
+</html>

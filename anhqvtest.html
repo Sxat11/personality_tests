@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de Personalidad - Aquí No Hay Quien Viva</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Corregido el selector universal (*) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            background-color: #14100c;
+            background-image: url('anhqv_fondo.jpg');
+            background-size: cover;
+            background-position: top center;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #fff;
+            overflow: hidden; /* Evita barras de desplazamiento durante la animación */
+        }
+
+        /* Placa en la esquina superior izquierda */
+        .placa-direccion {
+            position: absolute;
+            top: 25px;
+            left: 25px;
+            background-color: #1b365d;
+            color: #ffffff;
+            border: 2px solid #ffffff;
+            padding: 8px 18px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            border-radius: 4px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+            z-index: 10;
+        }
+
+        /* Logotipo en la esquina superior derecha */
+        .logo-esquina {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            z-index: 10;
+            animation: entradaLogo 1s ease-out forwards;
+        }
+
+        .logo-esquina img {
+            width: 220px;
+            height: auto;
+            filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.9));
+            transition: transform 0.3s ease;
+        }
+
+        .logo-esquina img:hover {
+            transform: scale(1.05) rotate(-2deg);
+        }
+
+        /* Tarjeta central transparente con animación retardada */
+        .portada-card {
+            /* Fondo transparente estilo cristal ahumado para que se vea la foto detrás */
+            background: rgba(18, 14, 11, 0.45);
+           
+            border: 2px solid rgba(212, 175, 55, 0.85);
+            border-radius: 20px;
+            padding: 40px 35px;
+            max-width: 540px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
+            z-index: 5;
+
+            /* Estado inicial oculto antes de la animación */
+            opacity: 0;
+            transform: translateY(35px) scale(0.92);
+            pointer-events: none; /* Evita clics accidentales mientras es invisible */
+
+            /* Animación: dura 0.9s, empieza tras 2.5 segundos de espera */
+            animation: aparecerTarjeta 0.9s cubic-bezier(0.22, 1, 0.36, 1) 1.0s forwards;
+        }
+
+        /* Definición de las animaciones */
+        @keyframes aparecerTarjeta {
+            0% {
+                opacity: 0;
+                transform: translateY(35px) scale(0.92);
+                pointer-events: none;
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+                pointer-events: auto;
+            }
+        }
+
+        @keyframes entradaLogo {
+            0% {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 15px;
+            color: #f8b500;
+            /* Contorno/sombra fuerte para leerse perfecto sobre fondo transparente */
+            text-shadow: 2px 2px 0px #8b1e1e, 0 4px 12px rgba(0, 0, 0, 0.9);
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #ffffff;
+            margin-bottom: 25px;
+            font-weight: 500;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95);
+        }
+
+        .info-test {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+            font-size: 0.85rem;
+            color: #f0f0f0;
+        }
+
+        .info-test span {
+            background: rgba(0, 0, 0, 0.45);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 6px 14px;
+            border-radius: 20px;
+        }
+
+        .btn-comenzar {
+            background: linear-gradient(135deg, #d32f2f, #9a0007);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            padding: 16px 36px;
+            font-size: 1.05rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(211, 47, 47, 0.6);
+            width: 100%;
+            max-width: 280px;
+        }
+
+        .btn-comenzar:hover {
+            transform: translateY(-3px) scale(1.04);
+            box-shadow: 0 12px 30px rgba(211, 47, 47, 0.9);
+            background: linear-gradient(135deg, #e53935, #b71c1c);
+        }
+
+        /* Adaptación para móviles */
+        @media (max-width: 768px) {
+            .placa-direccion {
+                top: 15px;
+                left: 15px;
+                font-size: 0.7rem;
+                padding: 6px 12px;
+            }
+            .logo-esquina {
+                top: 12px;
+                right: 15px;
+            }
+            .logo-esquina img {
+                width: 140px;
+            }
+            .portada-card {
+                padding: 30px 20px;
+                margin-top: 40px;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Placa arriba a la izquierda -->
+    <div class="placa-direccion">Calle Desengaño, 21</div>
+
+    <!-- Logotipo arriba a la derecha -->
+    <div class="logo-esquina">
+        <img src="anhqv_titulo.png" alt="Aquí No Hay Quien Viva">
+    </div>
+
+    <!-- Tarjeta central con efecto cristal y aparición retardada -->
+    <main class="portada-card">
+        <h1>¿Qué vecino eres realmente?</h1>
+        <p>
+            Juntas urgentes, derramas imposibles y cotilleos en el patio. Responde con sinceridad y descubre qué inquilino encaja con tu personalidad.
+        </p>
+
+        <!-- <div class="info-test">
+            <span>⏱️ 2 minutos</span>
+            <span>📊 Análisis por ejes</span>
+        </div> -->
+
+        <button class="btn-comenzar" onclick="window.location.href='test.html'">
+            Entrar al portal
+        </button>
+    </main>
+
+</body>
+
+</html>
