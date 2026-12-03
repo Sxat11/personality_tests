@@ -1,0 +1,1294 @@
+{
+  "meta": {
+    "titulo": "Test de Personalidad de Desengaño 21 (Aquí no hay quien viva)",
+    "total_preguntas": 20,
+    "total_personajes": 24,
+    "valores_iniciales": {
+      "estadisticas": {
+        "cotilleo": 4.5,
+        "egoismo": 4.5,
+        "temperamento": 4.5,
+        "liderazgo": 4.5,
+        "civismo": 4.5
+      },
+      "ejes": {
+        "control_caos": 0,
+        "picaresca_altruismo": 0,
+        "pasota_histerico": 0
+      }
+    },
+    "rangos": {
+      "estadisticas": {
+        "min": 1,
+        "max": 8
+      },
+      "ejes": {
+        "min": -10,
+        "max": 10
+      }
+    },
+    "metodo_emparejamiento": "distancia_euclidiana_normalizada"
+  },
+  "preguntas": [
+    {
+      "id": 1,
+      "titulo": "Derrama de emergencia en el edificio",
+      "pregunta": "Se ha roto la bajante general del edificio y hay que aprobar una derrama urgente de 300 € por piso en una junta extraordinaria. ¿Cómo reaccionas?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Pides la palabra el primero, sacas los estatutos de la comunidad y exiges presupuestos detallados para que todo se haga legalmente.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": -0.5,
+            "temperamento": 0.5,
+            "liderazgo": 1,
+            "civismo": 1,
+            "control_caos": -1.5,
+            "picaresca_altruismo": 1.5,
+            "pasota_histerico": 1
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Dices que tú no piensas pagar un duro porque tu piso es interior, armas un escándalo y amenazas con impugnar el acta.",
+          "modificadores": {
+            "cotilleo": 0.5,
+            "egoismo": 1,
+            "temperamento": 1,
+            "liderazgo": 0.5,
+            "civismo": -0.5,
+            "control_caos": -1.5,
+            "picaresca_altruismo": -1.5,
+            "pasota_histerico": 2
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Apuntas tu voto a favor rápidamente para irte cuanto antes, aunque luego planeas dar largas al administrador y no pagar hasta el año que viene.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 1,
+            "temperamento": -0.5,
+            "liderazgo": -0.5,
+            "civismo": -1,
+            "control_caos": 1.5,
+            "picaresca_altruismo": -1.5,
+            "pasota_histerico": -1
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Te quedas callado mirando el móvil o tomando algo; te da exactamente igual lo que decidan mientras no te toque bajar a vigilar a los obreros.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0,
+            "temperamento": -1,
+            "liderazgo": -1,
+            "civismo": 0,
+            "control_caos": 1,
+            "picaresca_altruismo": 0.5,
+            "pasota_histerico": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "titulo": "Ruidos extraños en el piso de arriba",
+      "pregunta": "Son las dos de la madrugada de un martes y escuchas tacones, música y gente gritando en el piso de arriba. ¿Qué haces?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Subes en pijama a aporrear la puerta gritando que vas a llamar a la policía municipal y a denunciarles en la próxima junta.",
+          "modificadores": {
+            "cotilleo": 0.5,
+            "egoismo": 0,
+            "temperamento": 1,
+            "liderazgo": 0.5,
+            "civismo": 0.5,
+            "control_caos": -1.5,
+            "picaresca_altruismo": 0,
+            "pasota_histerico": 2
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Pegas la oreja al techo o sales a la mirilla del rellano para averiguar quién ha subido a esa casa a estas horas y contárselo mañana a todo el portal.",
+          "modificadores": {
+            "cotilleo": 1.5,
+            "egoismo": 0,
+            "temperamento": 0,
+            "liderazgo": 0,
+            "civismo": 0,
+            "control_caos": -0.5,
+            "picaresca_altruismo": -1,
+            "pasota_histerico": 0.5
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Subes a tocar el timbre con cara de inocente a ver si te invitan a una copa y te cuelas en la fiesta.",
+          "modificadores": {
+            "cotilleo": 0.5,
+            "egoismo": 0.5,
+            "temperamento": -0.5,
+            "liderazgo": -0.5,
+            "civismo": -0.5,
+            "control_caos": 1.5,
+            "picaresca_altruismo": -0.5,
+            "pasota_histerico": -1
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Te das la vuelta en la cama, te pones unos tapones y sigues durmiendo como si nada.",
+          "modificadores": {
+            "cotilleo": -1,
+            "egoismo": 0,
+            "temperamento": -1,
+            "liderazgo": -0.5,
+            "civismo": 0,
+            "control_caos": 0.5,
+            "picaresca_altruismo": 0.5,
+            "pasota_histerico": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titulo": "Un paquete misterioso en portería",
+      "pregunta": "Llega un paquete enorme a la portería a nombre de un vecino que está de vacaciones y la caja viene medio abierta. ¿Cuál es tu reacción?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Lo precintas con celo sin mirar dentro y lo guardas bajo llave para entregárselo en mano cuando vuelva.",
+          "modificadores": {
+            "cotilleo": -1,
+            "egoismo": -1,
+            "temperamento": -0.5,
+            "liderazgo": 0,
+            "civismo": 1.5,
+            "control_caos": -1,
+            "picaresca_altruismo": 1.5,
+            "pasota_histerico": -0.5
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Echas un vistazo discreto por la rendija para saber qué se ha comprado y especular con los vecinos sobre de dónde saca el dinero.",
+          "modificadores": {
+            "cotilleo": 1.5,
+            "egoismo": 0.5,
+            "temperamento": 0,
+            "liderazgo": 0,
+            "civismo": -0.5,
+            "control_caos": -0.5,
+            "picaresca_altruismo": -1,
+            "pasota_histerico": 0.5
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Si es algo útil o de comer, te lo quedas unos días 'en depósito' y si no reclama nadie, ya verás.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 1.5,
+            "temperamento": -0.5,
+            "liderazgo": 0,
+            "civismo": -1.5,
+            "control_caos": 1.5,
+            "picaresca_altruismo": -2,
+            "pasota_histerico": -1
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Ni lo tocas ni preguntas; bastante tienes con tus propios líos como para hacer de cartero.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0,
+            "temperamento": -0.5,
+            "liderazgo": -0.5,
+            "civismo": 0,
+            "control_caos": 0.5,
+            "picaresca_altruismo": 0,
+            "pasota_histerico": -1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titulo": "Elección de presidente de la comunidad",
+      "pregunta": "Toca renovar el cargo de presidente del edificio por sorteo y sale tu número de piso. ¿Cómo lo afrontas?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Aceptas con solemnidad: por fin alguien con criterio va a poner orden y civismo en esta casa de locos.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": -0.5,
+            "temperamento": 0.5,
+            "liderazgo": 1.5,
+            "civismo": 1.5,
+            "control_caos": -2,
+            "picaresca_altruismo": 1.5,
+            "pasota_histerico": 1
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Aceptas encantado pensando en la cantidad de información privilegiada que vas a manejar y en los favores que podrás cobrarte.",
+          "modificadores": {
+            "cotilleo": 1,
+            "egoismo": 1,
+            "temperamento": 0.5,
+            "liderazgo": 1.5,
+            "civismo": -0.5,
+            "control_caos": -1.5,
+            "picaresca_altruismo": -1.5,
+            "pasota_histerico": 0.5
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Finges una enfermedad grave o te inventas que estás a punto de mudarte para encasquetarle el marrón al siguiente vecino.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 1,
+            "temperamento": 0.5,
+            "liderazgo": -1,
+            "civismo": -1,
+            "control_caos": 1.5,
+            "picaresca_altruismo": -1.5,
+            "pasota_histerico": 1
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Dices que sí para no discutir, pero no convocas ni una sola junta en todo el año y dejas los recibos sin firmar.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0,
+            "temperamento": -1,
+            "liderazgo": -1,
+            "civismo": -1,
+            "control_caos": 1.5,
+            "picaresca_altruismo": 0,
+            "pasota_histerico": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titulo": "Un nuevo inquilino sospechoso",
+      "pregunta": "Se muda al edificio un inquilino nuevo muy reservado que siempre baja con gafas de sol y maletines metálicos. ¿Qué haces?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Organizas un comité de investigación en el rellano y revisas su buzón y sus bolsas de basura para descubrir a qué se dedica.",
+          "modificadores": {
+            "cotilleo": 1.5,
+            "egoismo": 0,
+            "temperamento": 0.5,
+            "liderazgo": 0.5,
+            "civismo": -0.5,
+            "control_caos": -1,
+            "picaresca_altruismo": -1,
+            "pasota_histerico": 1.5
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Le das la bienvenida cordial en el ascensor y le explicas las normas básicas de reciclaje y horarios del portal.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": -1,
+            "temperamento": -0.5,
+            "liderazgo": 0.5,
+            "civismo": 1.5,
+            "control_caos": -1,
+            "picaresca_altruismo": 1.5,
+            "pasota_histerico": -0.5
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Intentas hacerte amigo suyo por si resulta ser un mafioso o millonario al que puedas sacar algún negocio.",
+          "modificadores": {
+            "cotilleo": 0.5,
+            "egoismo": 1.5,
+            "temperamento": 0,
+            "liderazgo": 0,
+            "civismo": -0.5,
+            "control_caos": 1,
+            "picaresca_altruismo": -1.5,
+            "pasota_histerico": -0.5
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Mientras no te moleste ni te pida dinero, como si fabrica billetes falsos en el salón.",
+          "modificadores": {
+            "cotilleo": -1,
+            "egoismo": 0,
+            "temperamento": -1,
+            "liderazgo": -0.5,
+            "civismo": 0,
+            "control_caos": 1,
+            "picaresca_altruismo": 0.5,
+            "pasota_histerico": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titulo": "El ascensor se queda encallado",
+      "pregunta": "Vas en el ascensor con dos vecinos más y de repente se va la luz y os quedáis atrapados entre dos plantas. ¿Cómo reaccionas?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Entras en pánico absoluto, empiezas a hiperventilar, aporreas las puertas y gritas que vais a morir asfixiados.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 0.5,
+            "temperamento": 1.5,
+            "liderazgo": -0.5,
+            "civismo": 0,
+            "control_caos": 0.5,
+            "picaresca_altruismo": 0,
+            "pasota_histerico": 2.5
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Tomas el mando de la situación, pulsas la alarma con calma y organizas los turnos para respirar y ahorrar batería de móvil.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": -0.5,
+            "temperamento": -0.5,
+            "liderazgo": 1.5,
+            "civismo": 1,
+            "control_caos": -1.5,
+            "picaresca_altruismo": 1,
+            "pasota_histerico": -1
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Aprovechas el encierro para sacarles los trapos sucios a tus dos compañeros de viaje y sonsacarles todos sus secretos.",
+          "modificadores": {
+            "cotilleo": 1.5,
+            "egoismo": 0,
+            "temperamento": 0,
+            "liderazgo": 0,
+            "civismo": 0,
+            "control_caos": -0.5,
+            "picaresca_altruismo": -1,
+            "pasota_histerico": 0
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Te sientas en el suelo del ascensor apoyado en la pared y te echas una cabezada hasta que vengan los técnicos.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0,
+            "temperamento": -1.5,
+            "liderazgo": -0.5,
+            "civismo": 0,
+            "control_caos": 1,
+            "picaresca_altruismo": 0.5,
+            "pasota_histerico": -2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "titulo": "Un billete de 50 € en la escalera",
+      "pregunta": "Bajas por las escaleras del portal y te encuentras un billete de 50 € tirado en el descansillo sin nadie alrededor. ¿Qué haces?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Lo guardas en el bolsillo a velocidad del rayo, miras hacia arriba por si hay cámaras y te vas al bar a celebrarlo.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 1.5,
+            "temperamento": -0.5,
+            "liderazgo": 0,
+            "civismo": -1,
+            "control_caos": 1.5,
+            "picaresca_altruismo": -2,
+            "pasota_histerico": -1
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Pones un cartel en el tablón de anuncios diciendo que se ha encontrado dinero y pidiendo que el dueño indique el número de serie.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": -1.5,
+            "temperamento": -0.5,
+            "liderazgo": 0.5,
+            "civismo": 1.5,
+            "control_caos": -1.5,
+            "picaresca_altruismo": 2,
+            "pasota_histerico": 0
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Vas llamando puerta por puerta preguntando de quién es solo para ver la cara que ponen y averiguar quién anda suelto de dinero.",
+          "modificadores": {
+            "cotilleo": 1.5,
+            "egoismo": -0.5,
+            "temperamento": 0,
+            "liderazgo": 0.5,
+            "civismo": 0.5,
+            "control_caos": -1,
+            "picaresca_altruismo": 0.5,
+            "pasota_histerico": 0.5
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Se lo das al portero o lo dejas encima del buzón para no complicarte la vida pensando de quién será.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": -0.5,
+            "temperamento": -0.5,
+            "liderazgo": -0.5,
+            "civismo": 0.5,
+            "control_caos": 0.5,
+            "picaresca_altruismo": 1,
+            "pasota_histerico": -1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "titulo": "Discusión acalorada en el rellano",
+      "pregunta": "Escuchas gritos en el rellano porque dos vecinos están discutiendo a muerte por una bolsa de basura que gotea. ¿Cuál es tu papel?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Sales inmediatamente a hacer de mediador apelando a la concordia, el respeto mutuo y las normas de higiene.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": -1,
+            "temperamento": 0,
+            "liderazgo": 1,
+            "civismo": 1.5,
+            "control_caos": -1,
+            "picaresca_altruismo": 1.5,
+            "pasota_histerico": 0.5
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Te metes en medio a gritar más alto que los dos para echarle la culpa a uno de ellos y avivar el conflicto.",
+          "modificadores": {
+            "cotilleo": 1,
+            "egoismo": 0.5,
+            "temperamento": 1.5,
+            "liderazgo": 0.5,
+            "civismo": -1,
+            "control_caos": 0.5,
+            "picaresca_altruismo": -1,
+            "pasota_histerico": 2
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Abres la puerta un par de centímetros con una taza en la mano para no perderte ni una palabra del espectáculo.",
+          "modificadores": {
+            "cotilleo": 1.5,
+            "egoismo": 0,
+            "temperamento": -0.5,
+            "liderazgo": -0.5,
+            "civismo": 0,
+            "control_caos": 0,
+            "picaresca_altruismo": -0.5,
+            "pasota_histerico": -1
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Subes el volumen de la televisión para no oírlos y pasas olímpicamente del tema.",
+          "modificadores": {
+            "cotilleo": -1,
+            "egoismo": 0,
+            "temperamento": -1,
+            "liderazgo": -0.5,
+            "civismo": 0,
+            "control_caos": 0.5,
+            "picaresca_altruismo": 0,
+            "pasota_histerico": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "titulo": "Un negocio 'infalible' en el videoclub",
+      "pregunta": "Un vecino te propone invertir tus ahorros en un negocio improvisado que promete duplicar el dinero en dos semanas. ¿Qué decides?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Le dices que eso es ilegal, que no tiene licencia de apertura y que vas a avisar al gestor de la comunidad.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": -0.5,
+            "temperamento": 0.5,
+            "liderazgo": 0.5,
+            "civismo": 1.5,
+            "control_caos": -2,
+            "picaresca_altruismo": 1,
+            "pasota_histerico": 1
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Te apuntas de cabeza y encima intentas meter a otros vecinos para llevarte tú una comisión por captación.",
+          "modificadores": {
+            "cotilleo": 0.5,
+            "egoismo": 1.5,
+            "temperamento": 0,
+            "liderazgo": 1,
+            "civismo": -1.5,
+            "control_caos": 1.5,
+            "picaresca_altruismo": -2,
+            "pasota_histerico": 0
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Te lo crees con toda tu buena fe y le das el dinero pensando que por fin vas a salir de pobre.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": -1,
+            "temperamento": 0,
+            "liderazgo": -1,
+            "civismo": 0.5,
+            "control_caos": 1,
+            "picaresca_altruismo": 1.5,
+            "pasota_histerico": 0.5
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Le das una palmadita en la espalda, le dices 'ya si eso lo vemos' y te vas a tomar una caña.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0,
+            "temperamento": -1,
+            "liderazgo": -0.5,
+            "civismo": 0,
+            "control_caos": 0.5,
+            "picaresca_altruismo": 0,
+            "pasota_histerico": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "titulo": "Cortan el agua sin previo aviso",
+      "pregunta": "Estás en mitad de la ducha con el pelo lleno de champú y de repente deja de salir agua del grifo. ¿Cómo reaccionas?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Sales en toalla al rellano gritando a pleno pulmón quién ha sido el incompetente que ha cerrado la llave de paso.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 0.5,
+            "temperamento": 1.5,
+            "liderazgo": 0.5,
+            "civismo": -0.5,
+            "control_caos": 0.5,
+            "picaresca_altruismo": -0.5,
+            "pasota_histerico": 2.5
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Te secas como puedes, te vistes y bajas al cuarto de contadores con una linterna a revisar las válvulas metódicamente.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": -0.5,
+            "temperamento": -0.5,
+            "liderazgo": 1,
+            "civismo": 1,
+            "control_caos": -1.5,
+            "picaresca_altruismo": 1,
+            "pasota_histerico": -0.5
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Te quitas el jabón usando las botellas de agua mineral de la nevera o bajando al bar de enfrente como si nada.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0,
+            "temperamento": -1,
+            "liderazgo": -0.5,
+            "civismo": 0,
+            "control_caos": 1.5,
+            "picaresca_altruismo": 0,
+            "pasota_histerico": -2
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Aprovechas para tocar el timbre de la vecina de al lado a ver si te deja usar su baño y de paso le cotilleas el piso.",
+          "modificadores": {
+            "cotilleo": 1.5,
+            "egoismo": 0.5,
+            "temperamento": 0,
+            "liderazgo": 0,
+            "civismo": 0,
+            "control_caos": 0.5,
+            "picaresca_altruismo": -1,
+            "pasota_histerico": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "titulo": "Una boda o evento importante en el portal",
+      "pregunta": "Un vecino organiza una celebración importante en el edificio y te pide ayuda con los preparativos. ¿Qué haces?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Asumes la dirección logística del evento: haces listas, cronogramas y te estresas porque todo salga perfecto.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": -1,
+            "temperamento": 0.5,
+            "liderazgo": 1.5,
+            "civismo": 1,
+            "control_caos": -2,
+            "picaresca_altruismo": 1.5,
+            "pasota_histerico": 1.5
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Criticas el vestido, el catering y los invitados desde la ventana, pero luego bajas la primera a coger canapés.",
+          "modificadores": {
+            "cotilleo": 1.5,
+            "egoismo": 1,
+            "temperamento": 0,
+            "liderazgo": 0,
+            "civismo": -0.5,
+            "control_caos": -0.5,
+            "picaresca_altruismo": -1.5,
+            "pasota_histerico": 0
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Te ofreces a encargarte de la bebida o la música, lo improvisas todo diez minutos antes y acaba siendo un desastre divertido.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 0,
+            "temperamento": -0.5,
+            "liderazgo": -0.5,
+            "civismo": -0.5,
+            "control_caos": 2,
+            "picaresca_altruismo": 0.5,
+            "pasota_histerico": -1
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Te escapas ese fin de semana o te quedas en tu sofá viendo una película para no socializar.",
+          "modificadores": {
+            "cotilleo": -1,
+            "egoismo": 0.5,
+            "temperamento": -1,
+            "liderazgo": -0.5,
+            "civismo": 0,
+            "control_caos": 0,
+            "picaresca_altruismo": 0,
+            "pasota_histerico": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "titulo": "Un coche bloquea el vado del garaje",
+      "pregunta": "Vas a salir con prisa (o llegas a casa) y hay un coche en doble fila bloqueando la entrada del edificio. ¿Qué haces?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Te quedas pitando sin parar durante diez minutos y llamas a la grúa municipal exigiendo una multa ejemplar.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 0.5,
+            "temperamento": 1.5,
+            "liderazgo": 0.5,
+            "civismo": 1,
+            "control_caos": -1.5,
+            "picaresca_altruismo": -0.5,
+            "pasota_histerico": 2
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Le dejas una nota pasivo-agresiva en el parabrisas o le levantas los limpiaparabrisas para darle una lección.",
+          "modificadores": {
+            "cotilleo": 0.5,
+            "egoismo": 0.5,
+            "temperamento": 0.5,
+            "liderazgo": 0,
+            "civismo": 0,
+            "control_caos": -1,
+            "picaresca_altruismo": -1,
+            "pasota_histerico": 0.5
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Te subes por la acera haciendo una maniobra imposible con tal de no esperar ni hablar con nadie.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0.5,
+            "temperamento": 0,
+            "liderazgo": 0,
+            "civismo": -1.5,
+            "control_caos": 2,
+            "picaresca_altruismo": -1,
+            "pasota_histerico": -0.5
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Apagas el motor, te pones la radio y esperas tranquilamente hasta que aparezca el dueño.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": -0.5,
+            "temperamento": -1.5,
+            "liderazgo": -0.5,
+            "civismo": 0.5,
+            "control_caos": 0,
+            "picaresca_altruismo": 1,
+            "pasota_histerico": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "titulo": "Encuentras una carta abierta en el buzón",
+      "pregunta": "Por error del cartero, han metido en tu buzón una carta certificada del banco dirigida a otro vecino. ¿Cuál es tu impulso?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "La pones al trasluz contra la bombilla del pasillo para intentar leer cuánto dinero debe antes de devolvérsela.",
+          "modificadores": {
+            "cotilleo": 1.5,
+            "egoismo": 0.5,
+            "temperamento": 0,
+            "liderazgo": 0,
+            "civismo": -1,
+            "control_caos": -0.5,
+            "picaresca_altruismo": -1.5,
+            "pasota_histerico": 0.5
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Subes inmediatamente a dársela en mano disculpándote por el error del servicio de correos.",
+          "modificadores": {
+            "cotilleo": -1,
+            "egoismo": -1,
+            "temperamento": -0.5,
+            "liderazgo": 0,
+            "civismo": 1.5,
+            "control_caos": -1,
+            "picaresca_altruismo": 1.5,
+            "pasota_histerico": 0
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "La dejas encima de los buzones y te olvidas; ya la recogerá cuando baje a por el pan.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0,
+            "temperamento": -0.5,
+            "liderazgo": -0.5,
+            "civismo": 0,
+            "control_caos": 1,
+            "picaresca_altruismo": 0,
+            "pasota_histerico": -1.5
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Se te traspapela entre tus revistas y aparece tres meses después debajo del sofá.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0,
+            "temperamento": -0.5,
+            "liderazgo": -1,
+            "civismo": -1,
+            "control_caos": 2,
+            "picaresca_altruismo": 0,
+            "pasota_histerico": -1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "titulo": "Inspección sanitaria o municipal en el edificio",
+      "pregunta": "Llega un inspector del ayuntamiento por una denuncia anónima sobre obras ilegales o humedades en el edificio. ¿Cómo actúas?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Lo recibes con carpeta en mano, le enseñas cada rincón del edificio y colaboras en todo para cumplir la ley.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": -0.5,
+            "temperamento": 0,
+            "liderazgo": 1,
+            "civismo": 1.5,
+            "control_caos": -2,
+            "picaresca_altruismo": 1.5,
+            "pasota_histerico": 0.5
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Lo entretienes en la portería con historias inventadas y cafés mientras tus amigos esconden los escombros en el trastero.",
+          "modificadores": {
+            "cotilleo": 0.5,
+            "egoismo": 1,
+            "temperamento": 0.5,
+            "liderazgo": 0.5,
+            "civismo": -1.5,
+            "control_caos": 1.5,
+            "picaresca_altruismo": -2,
+            "pasota_histerico": 0.5
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Te pones nervioso y acabas confesando sin querer todas las irregularidades del edificio delante del inspector.",
+          "modificadores": {
+            "cotilleo": 0.5,
+            "egoismo": -0.5,
+            "temperamento": 1,
+            "liderazgo": -1,
+            "civismo": 0.5,
+            "control_caos": 0.5,
+            "picaresca_altruismo": 1,
+            "pasota_histerico": 2
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "No abres la puerta de tu casa ni aunque llamen con orden judicial; tú no estás para nadie.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0.5,
+            "temperamento": -1,
+            "liderazgo": -0.5,
+            "civismo": -0.5,
+            "control_caos": 0.5,
+            "picaresca_altruismo": -0.5,
+            "pasota_histerico": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "titulo": "Crisis sentimental de un amigo",
+      "pregunta": "Un amigo o vecino llama a tu puerta llorando porque le ha dejado su pareja y necesita desahogarse. ¿Qué haces?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Le preparas una tila, le escuchas durante horas y le das consejos bienintencionados aunque algo dramáticos.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": -1.5,
+            "temperamento": 0.5,
+            "liderazgo": 0.5,
+            "civismo": 0.5,
+            "control_caos": -0.5,
+            "picaresca_altruismo": 2,
+            "pasota_histerico": 1
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Le consuelas cinco minutos para sacarle todos los detalles morbosos de la ruptura y contárselos luego al resto del bloque.",
+          "modificadores": {
+            "cotilleo": 1.5,
+            "egoismo": 0.5,
+            "temperamento": 0,
+            "liderazgo": 0,
+            "civismo": -0.5,
+            "control_caos": -0.5,
+            "picaresca_altruismo": -1.5,
+            "pasota_histerico": 0
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Te lo llevas de fiesta esa misma noche para que se olvide de todo y acabáis liándola pardísima.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": -0.5,
+            "temperamento": 0,
+            "liderazgo": 0.5,
+            "civismo": -0.5,
+            "control_caos": 2,
+            "picaresca_altruismo": 1,
+            "pasota_histerico": -0.5
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Le dices 'bah, ya se te pasará, todos son iguales' mientras sigues viendo el partido en la tele.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0.5,
+            "temperamento": -1,
+            "liderazgo": -0.5,
+            "civismo": 0,
+            "control_caos": 0.5,
+            "picaresca_altruismo": -0.5,
+            "pasota_histerico": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "titulo": "Reparto de tareas de limpieza en la escalera",
+      "pregunta": "Se rompe el contrato con la empresa de limpieza y se decide turnarse por pisos para barrer y fregar el portal. ¿Cuál es tu postura?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Haces un cuadrante plastificado, lo pegas en el ascensor y vigilas que cada vecino frote con lejía cuando le toca.",
+          "modificadores": {
+            "cotilleo": 0.5,
+            "egoismo": 0,
+            "temperamento": 0.5,
+            "liderazgo": 1.5,
+            "civismo": 1.5,
+            "control_caos": -2,
+            "picaresca_altruismo": 0.5,
+            "pasota_histerico": 1
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Te inventas una lumbalgia crónica o alegas que tú apenas pisas el portal para librarte de todos los turnos.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 1.5,
+            "temperamento": 0,
+            "liderazgo": 0,
+            "civismo": -1.5,
+            "control_caos": 1,
+            "picaresca_altruismo": -2,
+            "pasota_histerico": -0.5
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Cumples tu turno religiosamente e incluso limpias el tramo del vecino de al lado si ves que va muy liado.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": -1.5,
+            "temperamento": -0.5,
+            "liderazgo": 0,
+            "civismo": 1.5,
+            "control_caos": -0.5,
+            "picaresca_altruismo": 2,
+            "pasota_histerico": -0.5
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Cuando te toca, echas un cubo de agua por encima en dos minutos para cubrir el expediente y listo.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0.5,
+            "temperamento": -0.5,
+            "liderazgo": -0.5,
+            "civismo": -0.5,
+            "control_caos": 1.5,
+            "picaresca_altruismo": -0.5,
+            "pasota_histerico": -1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "titulo": "Un rumor sobre ti corre por el edificio",
+      "pregunta": "Te enteras de que en el patio se está comentando un rumor totalmente falso y exagerado sobre tu vida privada. ¿Cómo reaccionas?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Convocas una reunión o sales al rellano a gritos exigiendo rectificaciones y amenazando con querellas por calumnias.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 0.5,
+            "temperamento": 1.5,
+            "liderazgo": 0.5,
+            "civismo": 0,
+            "control_caos": -1,
+            "picaresca_altruismo": 0,
+            "pasota_histerico": 2.5
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Lanzas otro rumor aún más jugoso sobre quien empezó el chisme para desviar la atención y contraatacar.",
+          "modificadores": {
+            "cotilleo": 1.5,
+            "egoismo": 1,
+            "temperamento": 0.5,
+            "liderazgo": 0.5,
+            "civismo": -1,
+            "control_caos": 0,
+            "picaresca_altruismo": -2,
+            "pasota_histerico": 0.5
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Te ríes del asunto y hasta le sigues la broma a los vecinos para quedarte con ellos.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": -0.5,
+            "temperamento": -1,
+            "liderazgo": 0,
+            "civismo": 0,
+            "control_caos": 1.5,
+            "picaresca_altruismo": 0.5,
+            "pasota_histerico": -2
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Te afecta un poco por dentro, pero prefieres no entrar al trapo y dejar que el tiempo lo apague.",
+          "modificadores": {
+            "cotilleo": -1,
+            "egoismo": -0.5,
+            "temperamento": -0.5,
+            "liderazgo": -0.5,
+            "civismo": 0.5,
+            "control_caos": -0.5,
+            "picaresca_altruismo": 1,
+            "pasota_histerico": -0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "titulo": "Encuentran un animal suelto en el portal",
+      "pregunta": "Alguien se ha dejado abierto el portal y ha entrado un perro grande (o una cabra) que está paseando por las escaleras. ¿Qué haces?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Te subes encima de los buzones gritando histéricamente que te va a morder y que llamen a los bomberos.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 0.5,
+            "temperamento": 1.5,
+            "liderazgo": -0.5,
+            "civismo": 0,
+            "control_caos": 0.5,
+            "picaresca_altruismo": 0,
+            "pasota_histerico": 2.5
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Le das agua, le buscas el collar para localizar a su dueño y cuidas de él con todo el cariño del mundo.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": -1.5,
+            "temperamento": -0.5,
+            "liderazgo": 0.5,
+            "civismo": 1,
+            "control_caos": -0.5,
+            "picaresca_altruismo": 2,
+            "pasota_histerico": -0.5
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Intentas averiguar a quién pertenece para pedirle una recompensa económica por haberlo 'rescatado'.",
+          "modificadores": {
+            "cotilleo": 0.5,
+            "egoismo": 1.5,
+            "temperamento": 0,
+            "liderazgo": 0,
+            "civismo": -0.5,
+            "control_caos": 1,
+            "picaresca_altruismo": -2,
+            "pasota_histerico": -0.5
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Pasas por su lado sin mirarlo, abres tu puerta y que se encargue el portero.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0.5,
+            "temperamento": -1,
+            "liderazgo": -0.5,
+            "civismo": -0.5,
+            "control_caos": 0.5,
+            "picaresca_altruismo": -0.5,
+            "pasota_histerico": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "titulo": "Apagón general en todo el barrio",
+      "pregunta": "Se va la luz en toda la calle a las nueve de la noche y dicen que tardará horas en volver. ¿Cuál es tu plan?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Repartes velas por los pisos de los vecinos mayores y compruebas que nadie se haya quedado atrapado en el ascensor.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": -1.5,
+            "temperamento": -0.5,
+            "liderazgo": 1,
+            "civismo": 1.5,
+            "control_caos": -1,
+            "picaresca_altruismo": 2,
+            "pasota_histerico": 0
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Llamas cada dos minutos a la compañía eléctrica exigiendo hablar con el director general porque se te va a estropear la comida del congelador.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 1,
+            "temperamento": 1.5,
+            "liderazgo": 0.5,
+            "civismo": 0,
+            "control_caos": -1.5,
+            "picaresca_altruismo": -1,
+            "pasota_histerico": 2
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Bajas al bar de la esquina a beber cerveza antes de que se caliente y montas tertulia a la luz de las velas.",
+          "modificadores": {
+            "cotilleo": 0.5,
+            "egoismo": 0,
+            "temperamento": -1,
+            "liderazgo": 0,
+            "civismo": 0,
+            "control_caos": 1.5,
+            "picaresca_altruismo": 0.5,
+            "pasota_histerico": -1.5
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Aprovechas la oscuridad para hacer una conexión pirata al contador de la escalera y seguir teniendo luz gratis.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 1.5,
+            "temperamento": -0.5,
+            "liderazgo": 0,
+            "civismo": -2,
+            "control_caos": 2,
+            "picaresca_altruismo": -2,
+            "pasota_histerico": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "titulo": "Decisión final: El futuro de Desengaño 21",
+      "pregunta": "Una constructora ofrece comprar todo el edificio para derribarlo y construir oficinas de lujo. Hay que votar por unanimidad. ¿Qué haces?",
+      "opciones": [
+        {
+          "letra": "A",
+          "texto": "Te niegas rotundamente: este edificio tiene historia, aquí somos una familia y el dinero no lo es todo.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": -1.5,
+            "temperamento": 0.5,
+            "liderazgo": 1,
+            "civismo": 1.5,
+            "control_caos": -1,
+            "picaresca_altruismo": 2,
+            "pasota_histerico": 1
+          }
+        },
+        {
+          "letra": "B",
+          "texto": "Finges que no quieres vender solo para presionar a la constructora y sacar el doble de dinero que los demás por debajo de cuerda.",
+          "modificadores": {
+            "cotilleo": 0.5,
+            "egoismo": 2,
+            "temperamento": 0,
+            "liderazgo": 1,
+            "civismo": -1.5,
+            "control_caos": -0.5,
+            "picaresca_altruismo": -2.5,
+            "pasota_histerico": 0
+          }
+        },
+        {
+          "letra": "C",
+          "texto": "Entras en crisis porque no sabes dónde ir, cambias de opinión cuatro veces en diez minutos y bloqueas la votación.",
+          "modificadores": {
+            "cotilleo": 0,
+            "egoismo": 0,
+            "temperamento": 1.5,
+            "liderazgo": -1,
+            "civismo": 0,
+            "control_caos": 1,
+            "picaresca_altruismo": 0,
+            "pasota_histerico": 2.5
+          }
+        },
+        {
+          "letra": "D",
+          "texto": "Firmas lo que haga la mayoría; total, a ti te da lo mismo vivir aquí que en otro barrio.",
+          "modificadores": {
+            "cotilleo": -0.5,
+            "egoismo": 0,
+            "temperamento": -1,
+            "liderazgo": -1,
+            "civismo": 0,
+            "control_caos": 1,
+            "picaresca_altruismo": 0.5,
+            "pasota_histerico": -2
+          }
+        }
+      ]
+    }
+  ]
+}

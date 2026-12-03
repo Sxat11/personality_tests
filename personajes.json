@@ -1,0 +1,388 @@
+{
+    "personajes": [
+        {
+            "nombre": "Alex Guerra",
+            "foto": "alex.jpg",
+            "estadisticas": {
+                "cotilleo": 3,
+                "egoismo": 4,
+                "temperamento": 4,
+                "liderazgo": 2,
+                "civismo": 3
+            },
+            "ejes": {
+                "control_caos": 5.5,
+                "picaresca_altruismo": 1.5,
+                "pasota_histerico": -4.5
+            }
+        },
+        {
+            "nombre": "Alicia",
+            "foto": "alicia.jpg",
+            "estadisticas": {
+                "cotilleo": 6,
+                "egoismo": 7,
+                "temperamento": 6,
+                "liderazgo": 4,
+                "civismo": 3
+            },
+            "ejes": {
+                "control_caos": 4,
+                "picaresca_altruismo": -5,
+                "pasota_histerico": 4
+            }
+        },
+        {
+            "nombre": "Andres Guerra",
+            "foto": "andres.jpg",
+            "estadisticas": {
+                "cotilleo": 4,
+                "egoismo": 8,
+                "temperamento": 5,
+                "liderazgo": 7,
+                "civismo": 2
+            },
+            "ejes": {
+                "control_caos": -2,
+                "picaresca_altruismo": -7.5,
+                "pasota_histerico": 3.5
+            }
+        },
+        {
+            "nombre": "Bea",
+            "foto": "bea.jpg",
+            "estadisticas": {
+                "cotilleo": 4,
+                "egoismo": 2,
+                "temperamento": 5,
+                "liderazgo": 5,
+                "civismo": 7
+            },
+            "ejes": {
+                "control_caos": -4,
+                "picaresca_altruismo": 6.5,
+                "pasota_histerico": 1
+            }
+        },
+        {
+            "nombre": "Belen",
+            "foto": "belen.jpg",
+            "estadisticas": {
+                "cotilleo": 5,
+                "egoismo": 6,
+                "temperamento": 7,
+                "liderazgo": 3,
+                "civismo": 3
+            },
+            "ejes": {
+                "control_caos": 5,
+                "picaresca_altruismo": -3.5,
+                "pasota_histerico": 6.5
+            }
+        },
+        {
+            "nombre": "Carlos",
+            "foto": "carlos.jpg",
+            "estadisticas": {
+                "cotilleo": 5,
+                "egoismo": 5,
+                "temperamento": 7,
+                "liderazgo": 4,
+                "civismo": 5
+            },
+            "ejes": {
+                "control_caos": -1.5,
+                "picaresca_altruismo": 1,
+                "pasota_histerico": 7.5
+            }
+        },
+        {
+            "nombre": "Doña Concha",
+            "foto": "concha.jpg",
+            "estadisticas": {
+                "cotilleo": 8,
+                "egoismo": 8,
+                "temperamento": 7,
+                "liderazgo": 6,
+                "civismo": 3
+            },
+            "ejes": {
+                "control_caos": -8,
+                "picaresca_altruismo": -7.5,
+                "pasota_histerico": 6.5
+            }
+        },
+        {
+            "nombre": "Padre Miguel 'El Cura'",
+            "foto": "padre_miguel.jpg",
+            "estadisticas": {
+                "cotilleo": 3,
+                "egoismo": 2,
+                "temperamento": 2,
+                "liderazgo": 5,
+                "civismo": 8
+            },
+            "ejes": {
+                "control_caos": -6.5,
+                "picaresca_altruismo": 8,
+                "pasota_histerico": -6
+            }
+        },
+        {
+            "nombre": "Emilio Delgado",
+            "foto": "emilio.jpg",
+            "estadisticas": {
+                "cotilleo": 6,
+                "egoismo": 7,
+                "temperamento": 3,
+                "liderazgo": 4,
+                "civismo": 2
+            },
+            "ejes": {
+                "control_caos": 6.5,
+                "picaresca_altruismo": -4.5,
+                "pasota_histerico": -5.5
+            }
+        },
+        {
+            "nombre": "Fernando",
+            "foto": "fernando.jpg",
+            "estadisticas": {
+                "cotilleo": 3,
+                "egoismo": 3,
+                "temperamento": 2,
+                "liderazgo": 3,
+                "civismo": 6
+            },
+            "ejes": {
+                "control_caos": -2,
+                "picaresca_altruismo": 4.5,
+                "pasota_histerico": -7.5
+            }
+        },
+        {
+            "nombre": "Isabel 'La Hierbas'",
+            "foto": "isabel.jpg",
+            "estadisticas": {
+                "cotilleo": 5,
+                "egoismo": 4,
+                "temperamento": 4,
+                "liderazgo": 6,
+                "civismo": 6
+            },
+            "ejes": {
+                "control_caos": -3.5,
+                "picaresca_altruismo": 3.5,
+                "pasota_histerico": -2
+            }
+        },
+        {
+            "nombre": "Jose Miguel Cuesta",
+            "foto": "jose_miguel.jpg",
+            "estadisticas": {
+                "cotilleo": 4,
+                "egoismo": 5,
+                "temperamento": 4,
+                "liderazgo": 3,
+                "civismo": 3
+            },
+            "ejes": {
+                "control_caos": 4.5,
+                "picaresca_altruismo": -1.5,
+                "pasota_histerico": -3.5
+            }
+        },
+        {
+            "nombre": "Juan Cuesta",
+            "foto": "juan_cuesta.jpg",
+            "estadisticas": {
+                "cotilleo": 4,
+                "egoismo": 2,
+                "temperamento": 7,
+                "liderazgo": 7,
+                "civismo": 8
+            },
+            "ejes": {
+                "control_caos": -7.5,
+                "picaresca_altruismo": 6.5,
+                "pasota_histerico": 7
+            }
+        },
+        {
+            "nombre": "Lucia 'La Pija'",
+            "foto": "lucia.jpg",
+            "estadisticas": {
+                "cotilleo": 3,
+                "egoismo": 2,
+                "temperamento": 5,
+                "liderazgo": 6,
+                "civismo": 7
+            },
+            "ejes": {
+                "control_caos": -4.5,
+                "picaresca_altruismo": 7,
+                "pasota_histerico": 1.5
+            }
+        },
+        {
+            "nombre": "Mariano Delgado",
+            "foto": "mariano.jpg",
+            "estadisticas": {
+                "cotilleo": 4,
+                "egoismo": 7,
+                "temperamento": 2,
+                "liderazgo": 5,
+                "civismo": 1
+            },
+            "ejes": {
+                "control_caos": 5.5,
+                "picaresca_altruismo": -6,
+                "pasota_histerico": -8
+            }
+        },
+        {
+            "nombre": "Mauri",
+            "foto": "mauri.jpg",
+            "estadisticas": {
+                "cotilleo": 7,
+                "egoismo": 4,
+                "temperamento": 8,
+                "liderazgo": 6,
+                "civismo": 7
+            },
+            "ejes": {
+                "control_caos": -6,
+                "picaresca_altruismo": 2,
+                "pasota_histerico": 8.5
+            }
+        },
+        {
+            "nombre": "Natalia Cuesta",
+            "foto": "natalia.jpg",
+            "estadisticas": {
+                "cotilleo": 4,
+                "egoismo": 6,
+                "temperamento": 6,
+                "liderazgo": 3,
+                "civismo": 2
+            },
+            "ejes": {
+                "control_caos": 6,
+                "picaresca_altruismo": -3,
+                "pasota_histerico": 5
+            }
+        },
+        {
+            "nombre": "Nieves Cuesta",
+            "foto": "nieves.jpg",
+            "estadisticas": {
+                "cotilleo": 7,
+                "egoismo": 6,
+                "temperamento": 7,
+                "liderazgo": 7,
+                "civismo": 4
+            },
+            "ejes": {
+                "control_caos": -6.5,
+                "picaresca_altruismo": -4,
+                "pasota_histerico": 7
+            }
+        },
+        {
+            "nombre": "Pablo Guerra",
+            "foto": "pablo.jpg",
+            "estadisticas": {
+                "cotilleo": 3,
+                "egoismo": 5,
+                "temperamento": 3,
+                "liderazgo": 2,
+                "civismo": 3
+            },
+            "ejes": {
+                "control_caos": 5,
+                "picaresca_altruismo": -1,
+                "pasota_histerico": -6.5
+            }
+        },
+        {
+            "nombre": "Paquito",
+            "foto": "paco.jpg",
+            "estadisticas": {
+                "cotilleo": 4,
+                "egoismo": 3,
+                "temperamento": 3,
+                "liderazgo": 2,
+                "civismo": 3
+            },
+            "ejes": {
+                "control_caos": 6,
+                "picaresca_altruismo": 5.5,
+                "pasota_histerico": -5
+            }
+        },
+        {
+            "nombre": "Paloma",
+            "foto": "paloma.jpg",
+            "estadisticas": {
+                "cotilleo": 7,
+                "egoismo": 7,
+                "temperamento": 8,
+                "liderazgo": 8,
+                "civismo": 5
+            },
+            "ejes": {
+                "control_caos": -8.5,
+                "picaresca_altruismo": -5,
+                "pasota_histerico": 9.5
+            }
+        },
+        {
+            "nombre": "Roberto",
+            "foto": "roberto.jpg",
+            "estadisticas": {
+                "cotilleo": 4,
+                "egoismo": 6,
+                "temperamento": 6,
+                "liderazgo": 3,
+                "civismo": 3
+            },
+            "ejes": {
+                "control_caos": 4.5,
+                "picaresca_altruismo": -3.5,
+                "pasota_histerico": 5.5
+            }
+        },
+        {
+            "nombre": "Rocio 'La cartera'",
+            "foto": "rocio.jpg",
+            "estadisticas": {
+                "cotilleo": 4,
+                "egoismo": 3,
+                "temperamento": 4,
+                "liderazgo": 5,
+                "civismo": 6
+            },
+            "ejes": {
+                "control_caos": -3,
+                "picaresca_altruismo": 4.5,
+                "pasota_histerico": -1.5
+            }
+        },
+        {
+            "nombre": "Vicenta",
+            "foto": "vicenta.jpg",
+            "estadisticas": {
+                "cotilleo": 7,
+                "egoismo": 3,
+                "temperamento": 4,
+                "liderazgo": 2,
+                "civismo": 5
+            },
+            "ejes": {
+                "control_caos": -3.5,
+                "picaresca_altruismo": 1.5,
+                "pasota_histerico": -2.5
+            }
+        }
+    ]
+}
