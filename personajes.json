@@ -2,7 +2,7 @@
     "personajes": [
         {
             "nombre": "Alex Guerra",
-            "foto": "alex.jpg",
+            "foto": "alex.png",
             "estadisticas": {
                 "cotilleo": 3,
                 "egoismo": 4,
@@ -18,7 +18,7 @@
         },
         {
             "nombre": "Alicia",
-            "foto": "alicia.jpg",
+            "foto": "alicia.png",
             "estadisticas": {
                 "cotilleo": 6,
                 "egoismo": 7,
@@ -34,7 +34,7 @@
         },
         {
             "nombre": "Andres Guerra",
-            "foto": "andres.jpg",
+            "foto": "andres.png",
             "estadisticas": {
                 "cotilleo": 4,
                 "egoismo": 8,
@@ -50,7 +50,7 @@
         },
         {
             "nombre": "Bea",
-            "foto": "bea.jpg",
+            "foto": "bea.png",
             "estadisticas": {
                 "cotilleo": 4,
                 "egoismo": 2,
@@ -66,7 +66,7 @@
         },
         {
             "nombre": "Belen",
-            "foto": "belen.jpg",
+            "foto": "belen.png",
             "estadisticas": {
                 "cotilleo": 5,
                 "egoismo": 6,
@@ -82,7 +82,7 @@
         },
         {
             "nombre": "Carlos",
-            "foto": "carlos.jpg",
+            "foto": "carlos.png",
             "estadisticas": {
                 "cotilleo": 5,
                 "egoismo": 5,
@@ -98,7 +98,7 @@
         },
         {
             "nombre": "Doña Concha",
-            "foto": "concha.jpg",
+            "foto": "concha.png",
             "estadisticas": {
                 "cotilleo": 8,
                 "egoismo": 8,
@@ -114,7 +114,7 @@
         },
         {
             "nombre": "Padre Miguel 'El Cura'",
-            "foto": "padre_miguel.jpg",
+            "foto": "padre_miguel.png",
             "estadisticas": {
                 "cotilleo": 3,
                 "egoismo": 2,
@@ -130,7 +130,7 @@
         },
         {
             "nombre": "Emilio Delgado",
-            "foto": "emilio.jpg",
+            "foto": "emilio.png",
             "estadisticas": {
                 "cotilleo": 6,
                 "egoismo": 7,
@@ -146,7 +146,7 @@
         },
         {
             "nombre": "Fernando",
-            "foto": "fernando.jpg",
+            "foto": "fernando.png",
             "estadisticas": {
                 "cotilleo": 3,
                 "egoismo": 3,
@@ -162,7 +162,7 @@
         },
         {
             "nombre": "Isabel 'La Hierbas'",
-            "foto": "isabel.jpg",
+            "foto": "isabel.png",
             "estadisticas": {
                 "cotilleo": 5,
                 "egoismo": 4,
@@ -178,7 +178,7 @@
         },
         {
             "nombre": "Jose Miguel Cuesta",
-            "foto": "jose_miguel.jpg",
+            "foto": "jose_miguel.png",
             "estadisticas": {
                 "cotilleo": 4,
                 "egoismo": 5,
@@ -194,7 +194,7 @@
         },
         {
             "nombre": "Juan Cuesta",
-            "foto": "juan_cuesta.jpg",
+            "foto": "juan_cuesta.png",
             "estadisticas": {
                 "cotilleo": 4,
                 "egoismo": 2,
@@ -210,7 +210,7 @@
         },
         {
             "nombre": "Lucia 'La Pija'",
-            "foto": "lucia.jpg",
+            "foto": "lucia.png",
             "estadisticas": {
                 "cotilleo": 3,
                 "egoismo": 2,
@@ -226,7 +226,7 @@
         },
         {
             "nombre": "Mariano Delgado",
-            "foto": "mariano.jpg",
+            "foto": "mariano.png",
             "estadisticas": {
                 "cotilleo": 4,
                 "egoismo": 7,
@@ -242,7 +242,7 @@
         },
         {
             "nombre": "Mauri",
-            "foto": "mauri.jpg",
+            "foto": "mauri.png",
             "estadisticas": {
                 "cotilleo": 7,
                 "egoismo": 4,
@@ -258,7 +258,7 @@
         },
         {
             "nombre": "Natalia Cuesta",
-            "foto": "natalia.jpg",
+            "foto": "natalia.png",
             "estadisticas": {
                 "cotilleo": 4,
                 "egoismo": 6,
@@ -274,7 +274,7 @@
         },
         {
             "nombre": "Nieves Cuesta",
-            "foto": "nieves.jpg",
+            "foto": "nieves.png",
             "estadisticas": {
                 "cotilleo": 7,
                 "egoismo": 6,
@@ -290,7 +290,7 @@
         },
         {
             "nombre": "Pablo Guerra",
-            "foto": "pablo.jpg",
+            "foto": "pablo.png",
             "estadisticas": {
                 "cotilleo": 3,
                 "egoismo": 5,
@@ -306,7 +306,7 @@
         },
         {
             "nombre": "Paquito",
-            "foto": "paco.jpg",
+            "foto": "paco.png",
             "estadisticas": {
                 "cotilleo": 4,
                 "egoismo": 3,
@@ -322,7 +322,7 @@
         },
         {
             "nombre": "Paloma",
-            "foto": "paloma.jpg",
+            "foto": "paloma.png",
             "estadisticas": {
                 "cotilleo": 7,
                 "egoismo": 7,
@@ -338,7 +338,7 @@
         },
         {
             "nombre": "Roberto",
-            "foto": "roberto.jpg",
+            "foto": "roberto.png",
             "estadisticas": {
                 "cotilleo": 4,
                 "egoismo": 6,
@@ -354,7 +354,7 @@
         },
         {
             "nombre": "Rocio 'La cartera'",
-            "foto": "rocio.jpg",
+            "foto": "rocio.png",
             "estadisticas": {
                 "cotilleo": 4,
                 "egoismo": 3,
@@ -370,7 +370,7 @@
         },
         {
             "nombre": "Vicenta",
-            "foto": "vicenta.jpg",
+            "foto": "vicenta.png",
             "estadisticas": {
                 "cotilleo": 7,
                 "egoismo": 3,
